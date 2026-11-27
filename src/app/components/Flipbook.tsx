@@ -6,7 +6,7 @@
 import HTMLFlipBook from 'react-pageflip';
 import React, { useState, useEffect } from 'react';
 
-export type User = {
+type User = {
     id: number;
     name: string;
     email: string;
