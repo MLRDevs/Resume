@@ -1,12 +1,13 @@
 // Alex Miller
 // Landing page Resume
 
-
 import Header from './components/Header';
 import Footer from './components/Footer';
 import { FaCode, FaServer, FaTools, FaClipboardCheck } from "react-icons/fa";
 import BarTitle from './components/BarTitle';
 import Link from 'next/link';
+import IceCard from './components/IceCard';
+import TypingAnimation from './components/TypingAnimation';
 
 export const metadata = {
   title: 'AM - Home'
@@ -27,21 +28,22 @@ const HomePage = () => (
           <img
             src="/images/me.jpg"
             alt="Picture of Me"
-            className="w-64 h-64 sm:w-96 sm:h-96 object-cover rounded-full"
+            className="w-64 h-64 sm:w-96 sm:h-96 object-cover rounded-full animate-glow-pulse ring-5 ring-neon-teal"
           />
         </div>
 
         {/* introduction */}
         <div className="flex flex-col text-3xl text-center sm:w-3/4 md:w-1/2">
           <div className="text-ice-white">
-            Hello, I'm Alex I'm a  
+            Hello, I'm Alex and I am a
           </div>
           <div className="flex flex-col justify-center items-center">
-            <BarTitle title="Software Engineer" />
+            
+            <TypingAnimation text="Software Engineer" />
             <div className="text-ice-white text-xl">
-              Computer Science graduate with professional experience in biometric quality assurance and a strong foundation 
-              in software engineering. Skilled in software development, full-stack engineering, adapting to complex systems, 
-              and technical troubleshooting with interests in cybersecurity.
+              Computer Science graduate with professional experience in biometric quality assurance. Experienced in full-stack 
+              developing containerized applications, real time communication systems, and database driven solutions. Strong 
+              foundation in software engineering, adapting to complex systems, and troubleshooting.
             </div>
             <Link 
               href='/Miller_Alex_Resume.pdf'
@@ -55,18 +57,18 @@ const HomePage = () => (
       </div>
 
       {/* sections */}
-      <div className="flex flex-col xl:flex-row justify-center items-center xl:items-start gap-10 text-left text-2xl mt-10">
+      <div className="flex flex-col xl:flex-row xl:items-stretch gap-5 text-left text-2xl mt-10">
         
-        <div className="sm:w-1/2 m-10">
-          <BarTitle title="Quick Facts About Me" />
-          <div className="text-ice-white font-normal text-lg flex flex-col justify-center items-center gap-10">
+        <IceCard className="xl:w-1/2" title="Quick Facts About Me">
+          <div className="text-lg flex flex-col justify-center items-center gap-10">
             <ul className="list-disc">
               <li>Born and raised in the Upper Peninsula of Michigan</li>
               <li>
                 Hockey fan
-                <span className="text-red-500 font-bold"> #LGRW </span>
+                <span className="text-red-500 bg-black rounded-xl p-1 ml-1 font-bold"> #LGRW </span>
               </li>
               <li>Build stuff like this in my spare time, always learning</li>
+              <li>Bowling was my sport growing up</li>
             </ul>
             <Link
               href="/About"
@@ -76,49 +78,58 @@ const HomePage = () => (
               Check out more here
             </Link>
           </div>
-        </div>
+        </IceCard>
 
-        <div className="text-ice-white sm:w-1/2 m-10">
-          <BarTitle title="About This Site" />
+        <IceCard className="text-ice-white xl:w-1/2" title="About This Site">
           <div className="text-lg">
-            This site itself is a big project of mine. It was first built my first time using React and Nextjs. 
-            Since then, my skills have improved and it has been updated a few times reflecting those improved skills. 
-            This site is built with the following technologies:
+            <div>
+              This site itself is a big project of mine. It was first built my first time using React and Nextjs. 
+              Since then, my skills have improved and it has been updated a few times reflecting those improved skills. 
+              This site is built with the following technologies:
+            </div>
           </div>
-          <div className="mt-10 flex flex-col sm:flex-row gap-15 justify-center">  
-            <div className="flex flex-col items-center">
-              <h2 className="flex font-bold text-neon-teal items-center">
-                <FaCode className="mr-2" /> Frontend
-              </h2>
-              <ul className="list-disc font-normal text-lg">
+
+          {/* whole list */}
+          <div className="flex flex-col sm:flex-row gap-10 mt-10 text-lg">
+            
+            <div className="flex flex-col sm:w-1/3 items-center">
+              <div className="flex items-center justify-center gap-2 text-black bg-gradient-to-t from-bright-lake to-neon-teal rounded-xl p-1 mb-2">
+                <FaCode size={20}/>
+                <h2>Frontend</h2>
+              </div>
+              <ul className="list-disc">
                 <li>React</li>
-                <li>Next.js</li>
+                <li>TypeScript</li>
                 <li>TailwindCSS</li>
               </ul>
             </div>
 
-            <div className="flex flex-col items-center">
-              <h2 className="flex font-bold text-neon-teal items-center">
-                <FaServer className="mr-2" /> Backend
-              </h2>
-              <ul className="list-disc font-normal text-lg">
+            <div className="flex flex-col sm:w-1/3 items-center">
+              <div className="flex items-center justify-center gap-2 text-black bg-gradient-to-t from-bright-lake to-neon-teal rounded-xl p-1 mb-2">
+                <FaServer size={20}/>
+                <h2>Backend</h2>
+              </div>
+              <ul className="list-disc">
                 <li>Next.js</li>
-                <li>PostgreSQL + Prisma</li>
-                <li>RESTful APIs</li>
+                <li>PostgreSQL</li>
+                <li>REST APIs</li>
               </ul>
             </div>
 
-            <div className="flex flex-col items-center">
-              <h2 className="flex font-bold text-neon-teal items-center">
-                <FaClipboardCheck className="mr-2" /> Production
-              </h2>
-              <ul className="list-disc font-normal text-lg">
+            <div className="flex flex-col sm:w-1/3 items-center">
+              <div className="flex items-center justify-center gap-2 text-black bg-gradient-to-t from-bright-lake to-neon-teal rounded-xl p-1 mb-2">
+                <FaClipboardCheck size={20}/>
+                <h2>Production</h2>
+              </div>
+              <ul className="list-disc">
                 <li>Vercel</li>
-                <li>Neon</li>
+                <li>NeonDB</li>
               </ul>
             </div>
+
+
           </div>
-        </div>
+        </IceCard>
         
 
         

@@ -3,7 +3,7 @@
 
 
 import { NextResponse } from "next/server";
-import prisma from '../../../lib/prismaClient';
+import prisma from '@/lib/prismaClient';
 
 // get all of the users
 export async function GET() {
@@ -12,7 +12,7 @@ export async function GET() {
         return NextResponse.json(users);
     }
     catch(err) {
-        return NextResponse.json({ error: err }, { status: 500 });
+        return NextResponse.json({ error: err.message }, { status: 500 });
     }
 }
 

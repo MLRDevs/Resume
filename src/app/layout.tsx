@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Share_Tech } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { Bounce, ToastContainer } from 'react-toastify';
@@ -13,6 +13,12 @@ const geistSans = Geist({
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
+const shareTech = Share_Tech({
+  weight: '400',
+  variable: '--font-share-tech',
   subsets: ["latin"],
 });
 
@@ -33,7 +39,7 @@ export default function RootLayout({
         <meta name="apple-mobile-web-app-title" content="MLR" />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${shareTech.variable} antialiased`}
       >
         <ToastContainer
           position="top-center"

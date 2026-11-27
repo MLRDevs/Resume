@@ -1,42 +1,59 @@
 // Alex Miller
 // Project container for each project
 
+import IceCard from './IceCard';
+import { FaCode, FaGraduationCap, FaAward, FaDatabase, FaRegLightbulb, FaTools, FaBriefcase, FaProjectDiagram, FaUser } from "react-icons/fa";
+import { IoTerminalOutline } from 'react-icons/io5';
+
 type ProjectCardProps = {
     title: string,
-    list: string[],
+    tech: KeyValueItem[],
     description: string,
-    link?: string,
+    link: string,
 }
 
-const ProjectCard = ({ title, list, description, link }: ProjectCardProps) => {
+interface KeyValueItem {
+    id: number,
+    icon: string,
+    tech: string,
+}
+
+const ProjectCard = ({ title, tech, description, link }: ProjectCardProps) => {
     return (
-        <div>
+        <IceCard title={title} link={link}>
             <div className="flex flex-col gap-5 items-center">
-                <div className="text-center bg-gradient-to-r from-pale-green to-neon-teal font-bold text-xl text-black p-5 rounded-xl">
-                    <h3>{title}</h3>
-                    {link
-                        ? <h3><a href={link} target="_blank" className="text-blue-500 hover:text-navy-blue underline">check it out</a></h3>
-                        : <></>
-                    }
-                </div>
                 <div className="flex flex-col gap-5 md:flex-row md:gap-10 justify-center text-lg py-10">
-                    <div className="font-normal text-ice-white text-lg md:w-1/2">
-                        <h3 className="text-2xl font-bold text-neon-teal text-center">Basic Description</h3>
+                    <div className="font-normal text-ice-white text-lg md:w-3/4 flex flex-col items-center">
+                        <h3 className="text-2xl font-bold text-nordic-blue border-2 border-nordic-blue text-center bg-gradient-to-b from-ice-frost via-ice-pale to-ice-glacier rounded-xl w-full xl:w-[90%]">Description</h3>
                         <div className="font-normal py-5">
                             {description}
                         </div>
                     </div>
-                    <div className="font-normal text-ice-white text-lg md:w-1/2">
-                        <h3 className="text-2xl font-bold text-neon-teal text-center">Fun Facts</h3>
-                        <ul className="py-5 list-disc">
-                            {list.map((item:string) => (
-                                <li key={item}>{item}</li>
+                    <div className="font-normal text-ice-white text-lg md:w-1/4 flex flex-col items-center">
+                        <h3 className="text-2xl font-bold text-nordic-blue border-2 border-nordic-blue text-center bg-gradient-to-b from-ice-frost via-ice-pale to-ice-glacier rounded-xl w-full xl:w-[90%]">Technologies</h3>
+                        <ul className="py-5">
+                            {tech.map((item:KeyValueItem) => (
+                                <li key={item.id} className="flex gap-3 p-1">
+                                    {item.icon === 'Languages'
+                                        ? <IoTerminalOutline size={24} />
+                                        : item.icon === 'Web Development'
+                                            ? <FaCode size={24} />
+                                            : item.icon === 'Tools'
+                                                ? <FaTools size={24} />
+                                                : item.icon === 'Databases'
+                                                    ? <FaDatabase size={24} />
+                                                    : item.icon === 'Concepts'
+                                                        ? <FaRegLightbulb size={24} />
+                                                        : <p></p>
+                                    }
+                                    {item.tech}
+                                </li>
                             ))}         
                         </ul>
                     </div>
                 </div>
             </div>
-        </div>
+        </IceCard>
     );
 };
 

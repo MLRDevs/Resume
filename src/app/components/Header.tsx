@@ -46,7 +46,7 @@ export default function Header({ page }: { page:string }) {
                         href={`${p !== 'Home' ? `/${p}` : '/'}`}
                         title={`${p}`}
                         className={`
-                            ${page === p ? 'text-pale-green sm:text-neon-teal' : 'hover:text-pale-green sm:hover:text-neon-teal'} 
+                            ${page === p ? 'text-neon-teal' : 'hover:text-neon-teal'} 
                             text-base sm:text-xl
                         `}
                     >
@@ -102,9 +102,9 @@ export default function Header({ page }: { page:string }) {
                 style={{ height, transition: 'height 600ms ease' }} 
                 className="bg-navy-blue text-center h-0 overflow-hidden flex flex-col items-center"
             >
-                <div className="p-1 rounded-xl w-3/4 bg-pale-green m-5"></div>
+                <div className="p-1 rounded-xl w-3/4 bg-neon-teal m-5"></div>
                 <Links />
-                <div className="p-1 rounded-xl w-3/4 bg-pale-green m-5"></div>
+                <div className="p-1 rounded-xl w-3/4 bg-neon-teal m-5"></div>
             </div> 
             
         </div>

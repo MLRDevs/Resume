@@ -124,12 +124,12 @@ const config = {
       "value": "prisma-client-js"
     },
     "output": {
-      "value": "C:\\Users\\mille\\Documents\\CS\\Portfolio\\src\\generated\\prisma",
+      "value": "C:\\Users\\alexm\\Documents\\CS\\ResumeSite\\Resume\\src\\generated\\prisma",
       "fromEnvVar": null
     },
     "config": {
       "binaryTarget": [
-        "nativ",
+        "native",
         "debian-openssl-1.1.x"
       ],
       "engineType": "library"
@@ -137,12 +137,12 @@ const config = {
     "binaryTargets": [
       {
         "fromEnvVar": null,
-        "value": "rhel-openssl-3.0.x",
+        "value": "windows",
         "native": true
       }
     ],
     "previewFeatures": [],
-    "sourceFilePath": "C:\\Users\\mille\\Documents\\CS\\Portfolio\\prisma\\schema.prisma",
+    "sourceFilePath": "C:\\Users\\alexm\\Documents\\CS\\ResumeSite\\Resume\\prisma\\schema.prisma",
     "isCustomOutput": true
   },
   "relativeEnvPaths": {
@@ -165,8 +165,8 @@ const config = {
       }
     }
   },
-  "inlineSchema": "// This is your Prisma schema file,\n// learn more about it in the docs: https://pris.ly/d/prisma-schema\n\n// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?\n// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init\n\ngenerator client {\n  provider     = \"prisma-client-js\"\n  output       = \"../src/generated/prisma\"\n  binaryTarget = [\"nativ\", \"debian-openssl-1.1.x\"]\n}\n\nmodel Users {\n  id      Int    @id @default(autoincrement())\n  name    String\n  email   String @unique\n  company String\n}\n\ndatasource db {\n  provider = \"postgresql\"\n  url      = env(\"DATABASE_URL\")\n}\n",
-  "inlineSchemaHash": "fc39ddd1124866bed067bddf6a8d3e6c787b93f8840ee28ce2686acac98c5dfc",
+  "inlineSchema": "// This is your Prisma schema file,\n// learn more about it in the docs: https://pris.ly/d/prisma-schema\n\n// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?\n// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init\n\ngenerator client {\n  provider     = \"prisma-client-js\"\n  output       = \"../src/generated/prisma\"\n  binaryTarget = [\"native\", \"debian-openssl-1.1.x\"]\n}\n\nmodel Users {\n  id      Int    @id @default(autoincrement())\n  name    String\n  email   String @unique\n  company String\n}\n\ndatasource db {\n  provider = \"postgresql\"\n  url      = env(\"DATABASE_URL\")\n}\n",
+  "inlineSchemaHash": "afb88d41fe1438b516d70d00db90dac60c95a51fa51c6695dc87a0942ad98efd",
   "copyEngine": true
 }
 config.dirname = '/'

@@ -15,12 +15,12 @@ const RenderTree = ({node, current, visited, queued}: Props) => {
     if (!node) return null;
 
     const statusClass = current === node.name
-        ? 'bg-blue-500 text-ice-white p-1'
+        ? 'bg-blue-500 text-black p-1 border-2 border-black'
         : visited.includes(node.name)
-        ? 'bg-green-500 text-ice-white p-1'
+        ? 'bg-green-500 text-black p-1 border-2 border-black'
         : queued.includes(node.name)
-        ? 'bg-yellow-500 text-ice-white p-1'
-        : 'bg-red-500 text-ice-white p-1';
+        ? 'bg-yellow-500 text-black p-1 border-2 border-black'
+        : 'bg-red-500 text-black p-1 border-2 border-black';
 
     return (
         <li className="relative text-center text-xl font-bold">

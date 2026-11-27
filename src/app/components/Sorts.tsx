@@ -21,20 +21,20 @@ const Sorts = () => {
             <div className="flex flex-row items-center gap-10">
                 
                 {/* keys */}
-                <div className="font-bold px-5 py-5 text-ice-white text-center">
+                <div className="font-bold px-5 py-5 text-black text-center">
                     <ul className="flex flex-col gap-2">
-                        <li className="bg-red-500 rounded-xl p-1">Unsorted</li>
-                        <li className="bg-blue-500 rounded-xl p-1">Selected</li>
-                        <li className="bg-yellow-500 rounded-xl p-1">Swapping / Writing</li>
-                        <li className="bg-green-500 rounded-xl p-1">Sorted</li>
-                        <li className="bg-pink-500 rounded-xl p-1">Top Half</li>
-                        <li className="bg-gray-500 rounded-xl p-1">Bottom Half</li>
-                        <li className="bg-neon-teal/40 rounded-xl p-1">Pivot</li>
+                        <li className="bg-red-500 rounded-xl p-1 border-2 border-black">Unsorted</li>
+                        <li className="bg-blue-500 rounded-xl p-1 border-2 border-black">Selected</li>
+                        <li className="bg-yellow-500 rounded-xl p-1 border-2 border-black">Swapping / Writing</li>
+                        <li className="bg-green-500 rounded-xl p-1 border-2 border-black">Sorted</li>
+                        <li className="bg-pink-500 rounded-xl p-1 border-2 border-black">Top Half</li>
+                        <li className="bg-gray-500 rounded-xl p-1 border-2 border-black">Bottom Half</li>
+                        <li className="bg-neon-teal/40 rounded-xl p-1 border-2 border-black">Pivot</li>
                     </ul>
                 </div>
 
                 {/* array */}
-                <div className="font-bold text-xl">
+                <div className="font-bold text-xl border-2 border-black rounded-xl">
                     {arr.map((val,i) => {
                         let color = 'bg-red-500';
 
@@ -51,7 +51,7 @@ const Sorts = () => {
                             <div
                                 key={i}
                                 className= {
-                                    `${color} text-white flex justify-center pl-5 pr-5
+                                    `${color} text-black flex justify-center pl-5 pr-5
                                      ${i === 0 ? 'rounded-t-xl' : ''}
                                      ${i === 8 ? 'rounded-b-xl' : ''}
                                     `
@@ -69,8 +69,8 @@ const Sorts = () => {
             {/* buttons for sorts */}
             <div className="w-full flex flex-col py-10 px-10 gap-y-4 font-bold">
                 <button 
-                    className={`rounded-xl border-2 border-white text-white py-1 px-1
-                        ${disabled ? 'bg-gray-600' : 'bg-gray-900' }    
+                    className={`rounded-xl border-2 border-black text-black py-1 px-1
+                        ${disabled ? 'bg-gray-600' : 'bg-pale-green hover:bg-pale-green/80' }    
                     `}
                     onClick={() => {
                         setDisabled(true);
@@ -83,8 +83,8 @@ const Sorts = () => {
                     Bubble Sort
                 </button>
                 <button 
-                    className={`rounded-xl border-2 border-white text-white py-1 px-1
-                        ${disabled ? 'bg-gray-600' : 'bg-gray-900' }    
+                    className={`rounded-xl border-2 border-black text-black py-1 px-1
+                        ${disabled ? 'bg-gray-600' : 'bg-pale-green hover:bg-pale-green/80' }    
                     `}
                     onClick={() => {
                         setDisabled(true);
@@ -97,8 +97,8 @@ const Sorts = () => {
                     Selection Sort
                 </button>
                 <button 
-                    className={`rounded-xl border-2 border-white text-white py-1 px-1
-                        ${disabled ? 'bg-gray-600' : 'bg-gray-900' }    
+                    className={`rounded-xl border-2 border-black text-black py-1 px-1
+                        ${disabled ? 'bg-gray-600' : 'bg-pale-green hover:bg-pale-green/80' }    
                     `}
                     onClick={() => {
                         setDisabled(true);
@@ -111,8 +111,8 @@ const Sorts = () => {
                     Merge Sort
                 </button>
                 <button
-                    className={`rounded-xl border-2 border-white text-white py-1 px-1
-                        ${disabled ? 'bg-gray-600' : 'bg-gray-900' }    
+                    className={`rounded-xl border-2 border-black text-black py-1 px-1
+                        ${disabled ? 'bg-gray-600' : 'bg-pale-green hover:bg-pale-green/80' }    
                     `}
                     onClick={() => {
                         setDisabled(true);

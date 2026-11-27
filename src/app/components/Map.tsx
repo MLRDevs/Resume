@@ -14,13 +14,13 @@ import { FaGraduationCap, FaBriefcase, FaUniversity, FaHome } from "react-icons/
 const Map = () => {
 
     return (
-        <div className="">
+        <div className="flex items-center justify-center">
             <MapContainer 
                 key={typeof window !== "undefined" ? window.location.pathname: 'MAP'}
                 center={[42.324481,-95.917046]} 
                 zoom={4} 
                 scrollWheelZoom={true}
-                className="h-100 w-80 rounded-lg shadow-md"
+                className="h-100 w-80 lg:w-100 xl:w-150 rounded-lg shadow-md"
                 >
 
                 <TileLayer

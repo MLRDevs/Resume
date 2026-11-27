@@ -17,13 +17,12 @@ const Timeline = () => {
 
     const items = [
 
-        { tier: 'Foundation', type: 'Language', title: 'C++' },
-        { tier: 'Foundation', type: 'Language', title: 'Java' },
+        { tier: 'Foundation', type: 'Languages', title: 'C++' },
+        { tier: 'Foundation', type: 'Languages', title: 'Java' },
         { tier: 'Foundation', type: 'Web Development', title: 'HTML' },
         { tier: 'Foundation', type: 'Web Development', title: 'Javascript' },
         { tier: 'Foundation', type: 'Soft Skills', title: 'Adaptability' },
-        { tier: 'Foundation', type: 'Language', title: 'Typescript' },
-        { tier: 'Foundation', type: 'Language', title: 'Java' },
+        { tier: 'Foundation', type: 'Languages', title: 'Typescript' },
         { tier: 'Foundation', type: 'Tools', title: 'Windows' },
         { tier: 'Foundation', type: 'Soft Skills', title: 'Efficiency' },
         { tier: 'Foundation', type: 'Concepts', title: 'REST APIs' },
@@ -36,6 +35,7 @@ const Timeline = () => {
         { tier: 'Foundation', type: 'Soft Skills', title: 'Teamwork' },
         { tier: 'Foundation', type: 'Soft Skills', title: 'Patience' },
         { tier: 'Foundation', type: 'Soft Skills', title: 'Active Listening' },
+        { tier: 'Foundation', type: 'Web Development', title: 'TailwindCSS' },
 
         { tier: 'Execution', type: 'Web Development', title: 'CSS' },
         { tier: 'Execution', type: 'Web Development', title: 'Node.js' },
@@ -48,47 +48,47 @@ const Timeline = () => {
         { tier: 'Execution', type: 'Web Development', title: 'Next.js' },
         { tier: 'Execution', type: 'Web Development', title: 'Express.js' },
         { tier: 'Execution', type: 'Tools', title: 'Unity' },
-        { tier: 'Execution', type: 'Web Development', title: 'TailwindCSS' },
         { tier: 'Execution', type: 'Web Development', title: 'Vercel' },
         { tier: 'Execution', type: 'Web Development', title: 'Neon' },
         { tier: 'Execution', type: 'Soft Skills', title: 'Solo Work' },
         { tier: 'Execution', type: 'Soft Skills', title: 'Organization' },
 
-        { tier: 'Practice', type: 'Language', title: 'C#' },
-        { tier: 'Practice', type: 'Language', title: 'Python' },
+        { tier: 'Practice', type: 'Languages', title: 'C#' },
+        { tier: 'Practice', type: 'Languages', title: 'Python' },
         { tier: 'Practice', type: 'Tools', title: 'Docker' },
         { tier: 'Practice', type: 'Concepts', title: 'Algorithms' },
         { tier: 'Practice', type: 'Concepts', title: 'Agile Development' },
+        { tier: 'Practice', type: 'Languages', title: 'Bash'},
 
         { tier: 'Growing', type: 'Concepts', title: 'SaaS / PaaS' },
         { tier: 'Growing', type: 'Concepts', title: 'Dynamic Programming' },
         { tier: 'Growing', type: 'Tools', title: 'MacOS' },
 
-        { tier: 'Exposure', type: 'Language', title: 'Kotlin' },
-        { tier: 'Exposure', type: 'Language', title: 'Assembly' },
-        { tier: 'Exposure', type: 'Language', title: 'Smalltalk' },
-        { tier: 'Exposure', type: 'Language', title: 'C' },
-        { tier: 'Exposure', type: 'Tools', title: 'Android Studios' },
-        { tier: 'Exposure', type: 'Language', title: 'Rust' },
+        { tier: 'Exposure', type: 'Languages', title: 'Kotlin' },
+        { tier: 'Exposure', type: 'Languages', title: 'Assembly' },
+        { tier: 'Exposure', type: 'Languages', title: 'Smalltalk' },
+        { tier: 'Exposure', type: 'Languages', title: 'C' },
+        { tier: 'Exposure', type: 'Tools', title: 'Android Studio' },
+        { tier: 'Exposure', type: 'Languages', title: 'Rust' },
         { tier: 'Exposure', type: 'Web Development', title: 'Angular.js' },
 
 
 
         { type: 'Education', title: 'Calumet High School', date: 'Sep 2015 - June 2018' },
         { type: 'Education', title: 'Westwood High School ~ Diploma', date: 'Sep 2018 - May 2019' },
-        { type: 'Education', title: 'A.S of Science, General Education', date: 'Northern Michigan University | Graduated: Dec 2023' },
-        { type: 'Education', title: 'B.S of Science, Computer Science minor in Mathematics', date: 'Northern Michigan University | Graduated: May 2025' },
+        { type: 'Education', title: 'A.S, General Education', date: 'Northern Michigan University | Graduated: Dec 2023' },
+        { type: 'Education', title: 'B.S, Computer Science minor in Mathematics', date: 'Northern Michigan University | Graduated: May 2025' },
 
 
         { type: 'Work', title: 'Isle Royale Ferry Line', role: 'Crew Member', date: 'Summers 2022-2025'},
-        { type: 'Work', title: 'iBeta Quality Assurance', role: 'Biometrics Tester', date: 'March 2026 - present'},
+        { type: 'Work', title: 'iBeta Quality Assurance', role: 'Biometrics QA Tester', date: 'March 2026 - October 2026'},
 
         { type: 'Awards', title: 'Michigan Governor\'s High School Cyber Challenge', date: '2018' },
 
     ];
 
     const iconmap:any = {
-        Language: <IoTerminalOutline size={24} />,
+        Languages: <IoTerminalOutline size={24} />,
         'Web Development': <FaCode size={24} />,
         Tools: <FaTools size={24} />,
         Databases: <FaDatabase size={24} />,
@@ -116,29 +116,66 @@ const Timeline = () => {
     ]
 
     return (
-        <div className="w-80 md:w-150 2xl:w-full flex flex-col justify-center items-center gap-5">
+        <div className="w-full flex flex-col justify-center items-center gap-5">
 
             {/* dropdown menu */}
             <div className="mb-6">
                 <select
                     value={filter}
                     onChange={(e) => setFilter(e.target.value)}
-                    className="border px-2 py-1 rounded-xl text-ice-white font-bold bg-neon-teal/40"
+                    className="border px-2 py-1 rounded-xl text-black font-bold bg-neon-teal"
                 >
-                    <option className="bg-navy-blue font-bold" value="All">All</option>
+                    <option className="bg-navy-blue font-bold text-ice-white" value="All">All</option>
                     {FilterTypes.map((t:any) => (
-                        <option key={t} className="bg-navy-blue font-bold" value={t} >{t}</option>
+                        <option key={t} className="bg-navy-blue font-bold text-ice-white" value={t} >{t}</option>
                     ))}
                 </select>
 
             </div>
 
+            <div className="flex flex-col md:flex-row gap-5 font-bold">
+                <div className="flex flex-row gap-5 justify-center items-center">
+                    <div className="text-green-500">
+                        Foundation
+                    </div>
+                    <div className="text-orange-500">
+                        Execution
+                    </div>
+                    <div className="text-blue-500">
+                        Practice
+                    </div>
+                </div>
+                <div className="flex flex-row gap-5 justify-center items-center">
+                    <div className="text-yellow-500">
+                        Growing
+                    </div>
+                    <div className="text-gray-500">
+                        Exposure
+                    </div>
+                </div>
+            </div>
+
 
             {/* Timeline */}
-            <ul className="h-75 m-5 overflow-y-auto w-80 md:w-150 2xl:w-full overflow-x-hidden">
+            <ul className="h-75 m-5 overflow-y-auto w-full overflow-x-hidden">
                 {filteritems.map((item,index) => (
                     <li key={index} className="mt-5 relative w-full overflow-x-auto">
-                        <div className="flex items-center gap-3">
+                        <div 
+                            className={`flex items-center gap-3 
+                                ${
+                                    item.tier === 'Foundation'
+                                        ? 'text-green-500'
+                                        : item.tier === 'Execution'
+                                            ? 'text-orange-500'
+                                            : item.tier === 'Practice'
+                                                ? 'text-blue-500'
+                                                : item.tier === 'Growing'
+                                                    ? 'text-yellow-500'
+                                                    : item.tier === 'Exposure'
+                                                        ? 'text-gray-500'
+                                                        : 'text-ice-white'
+                                }`}
+                        >
                             <span className="text-xl">{iconmap[item.type]}</span>
                             <p className=" font-bold capitalize">{item.title}</p>
                         </div>
