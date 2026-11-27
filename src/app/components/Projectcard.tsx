@@ -9,7 +9,7 @@ type ProjectCardProps = {
     title: string,
     tech: KeyValueItem[],
     description: string,
-    link: string,
+    link?: string,
 }
 
 interface KeyValueItem {
