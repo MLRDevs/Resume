@@ -9,9 +9,16 @@ import BarTitle from './BarTitle';
 import IceCard from './IceCard';
 import FlipBook from './Flipbook';
 
+type User = {
+    id: number,
+    name: string,
+    email: string,
+    compnany: string,
+}
+
 const Guestbook = () => {
 
-    const [users, setUsers] = useState<{ name: string; email: string; company: string }[]>([]);
+    const [users, setUsers] = useState<User[]>([]);
     const [formdata, setFormdata] = useState({ name: '', email: '', company: ''});
     const [errors, setErrors] = useState<{ [key:string]:boolean}>({});
 
