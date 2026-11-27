@@ -132,7 +132,7 @@ const Tree = () => {
             </div>
 
             {/* order */}
-            <div className="font-bold text-lg text-neon-green font-shareTech bg-black min-w-[75%] md:min-w-[50%] min-h-20 flex flex-col items-center rounded-xl p-1">
+            <div className="font-bold text-lg text-neon-green font-shareTech bg-black min-w-[80%] md:min-w-[50%] min-h-20 flex flex-col items-center rounded-xl p-1">
                 <div className="">
                     Traversal Order 
                 </div>

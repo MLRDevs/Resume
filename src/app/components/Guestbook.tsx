@@ -78,7 +78,7 @@ const Guestbook = () => {
     }
 
     return (
-        <IceCard className="" title="Guestbook">
+        <IceCard className="w-full" title="Guestbook">
             <div className="flex flex-col md:flex-row w-full gap-5">
                 {/* blurb */}
                 <div className="flex flex-col items-center justify-center gap-5 w-full md:w-1/3 min-w-0">
