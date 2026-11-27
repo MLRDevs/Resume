@@ -115,6 +115,18 @@ export default function FlipBook({ users }:{ users: User[] }) {
                     mobileScrollSupport={true}
                     drawShadow={true}
                     flippingTime={1000}
+                    className="flipbook"
+                    style={{}}
+                    startPage={0}
+                    minWidth={300}
+                    maxWidth={1000}
+                    minHeight={400}
+                    maxHeight={1500}
+                    maxShadowOpacity={0.5}
+                    clickEventForward={true}
+                    useMouseEvents={true}
+                    swipeDistance={30}
+                    disableFlipByClick={false}
                 >
                     {/* cover page */}
                     <CoverPage key="front-cover"/>
