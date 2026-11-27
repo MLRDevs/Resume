@@ -8,13 +8,8 @@ import { ErrorAlert } from './Alerts';
 import BarTitle from './BarTitle';
 import IceCard from './IceCard';
 import FlipBook from './Flipbook';
+import type User from './Flipbook';
 
-type User = {
-    id: number,
-    name: string,
-    email: string,
-    compnany: string,
-}
 
 const Guestbook = () => {
 
