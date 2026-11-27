@@ -30,7 +30,7 @@ export async function POST(req: Request) {
         });
         return NextResponse.json(user);
     }
-    catch() {
+    catch {
         return NextResponse.json('Failed to create row', { status: 500});
     }
     
