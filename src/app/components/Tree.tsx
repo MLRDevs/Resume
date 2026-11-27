@@ -35,29 +35,27 @@ const Tree = () => {
     return (
         <div className="py-10 flex flex-col items-center">
             
-            <div className="flex flex-col items-center md:flex-row">
-
-                <div className="flex flex-col items-center">
-                    <div className="flex flex-row items-center">
+            <div className="flex flex-col lg:flex-row items-center gap-10">
+                
+                {/* container holding keys and tree */}
+                <div className="flex flex-col lg:flex-row items-center">
                         
-                        {/* Key for tree */}
-                        <div className="font-bold text-black text-center px-5 py-5">
-                            <ul className="flex flex-col gap-2">
-                                <li className="bg-red-500 rounded-xl p-1 border-2 border-black">Not Visited</li>
-                                <li className="bg-blue-500 rounded-xl p-1 border-2 border-black">Current Node</li>
-                                <li className="bg-yellow-500 rounded-xl p-1 border-2 border-black">In Queue</li>
-                                <li className="bg-green-500 rounded-xl p-1 border-2 border-black">Visited</li>
-                            </ul>
-                        </div>
-                        
-                        {/* tree itself */}
-                        <div className="flex px-10">
-                            <ul>
-                                <RenderTree node={root} current={current} visited={visited} queued={queued} />
-                            </ul>
-                        </div>
+                    {/* Key for tree */}
+                    <div className="font-bold text-black text-center px-5 py-5">
+                        <ul className="flex flex-row lg:flex-col justify-center gap-2">
+                            <li className="bg-red-500 rounded-xl p-1 border-2 border-black">Not Visited</li>
+                            <li className="bg-blue-500 rounded-xl p-1 border-2 border-black">Current Node</li>
+                            <li className="bg-yellow-500 rounded-xl p-1 border-2 border-black">In Queue</li>
+                            <li className="bg-green-500 rounded-xl p-1 border-2 border-black">Visited</li>
+                        </ul>
                     </div>
                     
+                    {/* tree itself */}
+                    <div className="flex px-10">
+                        <ul>
+                            <RenderTree node={root} current={current} visited={visited} queued={queued} />
+                        </ul>
+                    </div>
                 </div>
 
                 {/* buttons for sorting */}

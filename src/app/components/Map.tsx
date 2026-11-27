@@ -20,7 +20,7 @@ const Map = () => {
                 center={[42.324481,-95.917046]} 
                 zoom={4} 
                 scrollWheelZoom={true}
-                className="h-100 w-80 lg:w-100 xl:w-150 rounded-lg shadow-md"
+                className="h-100 w-70 lg:w-100 xl:w-150 rounded-lg shadow-md"
                 >
 
                 <TileLayer

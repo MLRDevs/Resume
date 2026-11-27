@@ -105,8 +105,8 @@ export default function FlipBook({ users }:{ users: User[] }) {
             <div className="shrink-0">
                 <HTMLFlipBook
                     key={isPortrait ? 'portrait' : 'landscape'}
-                    width={350}
-                    height={500}
+                    width={300}
+                    height={400}
                     size="fixed"
                     autoSize={false}
                     usePortrait={isPortrait}
@@ -119,9 +119,9 @@ export default function FlipBook({ users }:{ users: User[] }) {
                     className="flipbook"
                     style={{}}
                     startPage={0}
-                    minWidth={350}
+                    minWidth={300}
                     maxWidth={1000}
-                    minHeight={500}
+                    minHeight={400}
                     maxHeight={1500}
                     maxShadowOpacity={0.5}
                     clickEventForward={true}
