@@ -12,7 +12,8 @@ export async function GET() {
         return NextResponse.json(users);
     }
     catch(err) {
-        return NextResponse.json({ error: err.message }, { status: 500 });
+        const message = err instanceof Error ? err.message : String(err);
+        return NextResponse.json({ error: message }, { status: 500 });
     }
 }
 
@@ -29,7 +30,7 @@ export async function POST(req: Request) {
         });
         return NextResponse.json(user);
     }
-    catch(err) {
+    catch() {
         return NextResponse.json('Failed to create row', { status: 500});
     }
     
