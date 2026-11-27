@@ -24,9 +24,9 @@ export default function SkillsPage() {
             {/* Header at the top */}
             <Header page="Skills"/>
 
-            <div className="flex flex-col justify-center items-center m-10 gap-10">
+            <div className="flex flex-col justify-center items-stretch mx-4 my-10 md:m-10 gap-10">
 
-                <div className="flex flex-col xl:flex-row gap-10">
+                <div className="w-full flex flex-col xl:flex-row gap-10">
 
                     {/* title */}
                     <IceCard className="xl:w-1/2 flex flex-col items-center gap-5" title="Skills">
@@ -56,7 +56,10 @@ export default function SkillsPage() {
 
                 </div>
 
-                <Guestbook />
+                {/* Guestbook */}
+                <div className="w-full">            
+                    <Guestbook />
+                </div>
 
                 {/* Algorithms */}
                 <IceCard className="w-full" title="Algorithms">
@@ -64,7 +67,7 @@ export default function SkillsPage() {
                     <div className="flex flex-col justify-center xl:flex-row gap-5">
 
                         {/* trees */}
-                        <div className="xl:w-1/2 flex flex-col gap-3 items-center">
+                        <div className="w-full xl:w-1/2 flex flex-col gap-3 items-center">
                             <h3 className="w-full md:w-1/2 text-center bg-gradient-to-b from-ice-frost via-ice-pale to-ice-glacier font-bold text-xl text-nordic-blue p-5 rounded-xl border-2 border-nordic-blue">Tree Traversal</h3>
                             <div className="">
                                 <Tree />
@@ -72,7 +75,7 @@ export default function SkillsPage() {
                         </div>
 
                         {/* Sorting */}
-                        <div className="xl:w-1/2 flex flex-col gap-3 items-center">
+                        <div className="w-full xl:w-1/2 flex flex-col gap-3 items-center">
                             <h3 className="w-full md:w-1/2 text-center bg-gradient-to-b from-ice-frost via-ice-pale to-ice-glacier font-bold text-xl text-nordic-blue p-5 rounded-xl border-2 border-nordic-blue">Array Sorting</h3>
                             <div className="">
                                 <Sorts />

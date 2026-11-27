@@ -32,7 +32,7 @@ export default function AboutPage() {
                 {/* Header at the top */}
                 <Header page="About"/>
 
-                <div className="flex flex-col gap-10 justify-center items-center m-10">
+                <div className="flex flex-col justify-center items-stretch xl:items-center mx-4 my-10 md:m-10 gap-10">
 
                     <div className="flex flex-col md:flex-row justify-center items-stretch gap-10">
 

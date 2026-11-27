@@ -79,7 +79,8 @@ const Guestbook = () => {
 
     return (
         <IceCard className="w-full" title="Guestbook">
-            <div className="flex flex-col md:flex-row w-full gap-5">
+            <div className="flex flex-col md:flex-row w-full gap-5 min-w-0">
+                
                 {/* blurb */}
                 <div className="flex flex-col items-center justify-center gap-5 w-full md:w-1/3 min-w-0">
                     <div className="text-lg text-ice-white">
@@ -143,7 +144,7 @@ const Guestbook = () => {
                 </div>
 
                 {/* book */}
-                <div className="w-full md:w-2/3 flex justify-center overflow-x-hidden">
+                <div className="w-full md:w-2/3 min-w-0 flex justify-center overflow-x-auto">
                     <FlipBook users={users} />
                 </div>
             </div>

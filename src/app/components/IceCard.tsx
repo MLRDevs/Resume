@@ -36,7 +36,7 @@ export default function IceCard({
                         : ''
                     }
                 </div>
-                <div className="w-full p-10 min-w-0">
+                <div className="w-full min-w-0 box-border p-10">
                     {children}
                 </div>
             </div>

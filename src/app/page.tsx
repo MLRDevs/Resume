@@ -19,7 +19,7 @@ const HomePage = () => (
     {/* The Header appears at the top */}
     <Header page="Home" />
 
-    <div className="flex flex-col justify-center items-center m-10 gap-10">
+    <div className="flex flex-col justify-center items-stretch mx-4 my-10 md:m-10 gap-10">
 
       <div className="flex flex-col sm:flex-row gap-10 justify-center items-center">
 
@@ -35,11 +35,14 @@ const HomePage = () => (
         {/* introduction */}
         <div className="flex flex-col text-3xl text-center sm:w-3/4 md:w-1/2">
           <div className="text-ice-white">
-            Hello, I'm Alex and I am a
+            Hello, I'm Alex and I'm a
           </div>
           <div className="flex flex-col justify-center items-center">
             
-            <TypingAnimation text="Software Engineer" />
+            <div className="flex justify-center items-center w-full m-5">
+              <TypingAnimation text="Software Engineer" />
+            </div>
+
             <div className="text-ice-white text-xl">
               Computer Science graduate with professional experience in biometric quality assurance. Experienced in full-stack 
               developing containerized applications, real time communication systems, and database driven solutions. Strong 

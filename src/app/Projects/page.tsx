@@ -20,7 +20,7 @@ export default function ProjectsPage() {
             <Header page="Projects"/>
 
             {/* main section */}
-            <div className="flex flex-col justify-center items-center m-10 gap-20">
+            <div className="flex flex-col justify-center items-stretch mx-4 my-10 md:m-10 gap-10">
 
                 {/* list of projects */}
                 <div className="flex flex-col justify-center items-center gap-20">
