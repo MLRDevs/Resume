@@ -111,6 +111,7 @@ export default function FlipBook({ users }:{ users: User[] }) {
                     autoSize={false}
                     usePortrait={isPortrait}
                     showPageCorners={false}
+                    startZIndex={0}
                     showCover={true}
                     mobileScrollSupport={true}
                     drawShadow={true}
@@ -118,15 +119,16 @@ export default function FlipBook({ users }:{ users: User[] }) {
                     className="flipbook"
                     style={{}}
                     startPage={0}
-                    minWidth={300}
+                    minWidth={350}
                     maxWidth={1000}
-                    minHeight={400}
+                    minHeight={500}
                     maxHeight={1500}
                     maxShadowOpacity={0.5}
                     clickEventForward={true}
                     useMouseEvents={true}
                     swipeDistance={30}
                     disableFlipByClick={false}
+                    renderOnlyPageLengthChange={true}
                 >
                     {/* cover page */}
                     <CoverPage key="front-cover"/>
