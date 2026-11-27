@@ -5,6 +5,7 @@
 
 import { motion } from 'framer-motion';
 import BarTitle from './BarTitle';
+import type { ReactNode } from 'react';
 
 export default function IceCard({ 
     children, 
