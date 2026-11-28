@@ -21,7 +21,7 @@ type EntryPageProps = {
 const EntryPage = React.forwardRef<HTMLDivElement, EntryPageProps>(
     ({ entry, number }, ref) => {
         return (
-            <div className="bg-gradient-to-b from-ice-pale via-ice-pale to-ice-frost" ref={ref}>
+            <div className="bg-gradient-to-b from-ice-pale via-ice-pale to-ice-frost rounded-xl" ref={ref}>
                 <div className="page-inner">
                     <h2>{entry.name}</h2>
 
