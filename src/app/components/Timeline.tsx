@@ -80,7 +80,7 @@ const Timeline = () => {
         { type: 'Education', title: 'B.S, Computer Science minor in Mathematics', date: 'Northern Michigan University | Graduated: May 2025' },
 
 
-        { type: 'Work', title: 'Isle Royale Ferry Line', role: 'Crew Member', date: 'Summers 2022-2025'},
+        { type: 'Work', title: 'Isle Royale Ferry Line', role: 'Deckhand', date: 'Summers 2022-2025'},
         { type: 'Work', title: 'iBeta Quality Assurance', role: 'Biometrics QA Tester', date: 'March 2026 - October 2026'},
 
         { type: 'Awards', title: 'Michigan Governor\'s High School Cyber Challenge', date: '2018' },
