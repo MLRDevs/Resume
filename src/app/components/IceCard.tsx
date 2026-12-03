@@ -29,7 +29,7 @@ export default function IceCard({
             className={`${className} flex-1`}
         >
             <div className="w-full h-full navy-card animate-glow-pulse ring-5 ring-neon-teal items-center">
-                <div className="bg-black text-neon-green font-shareTech font-bold rounded-xl w-full text-center p-1 text-3xl">
+                <div className="bg-black text-neon-green font-shareTech font-bold rounded-t-xl w-full text-center p-1 text-3xl">
                     {title}
                     {link
                         ? <span> | <a className="underline text-blue-500 hover:text-blue-600" href={link} target='__blank'>Link</a></span>
