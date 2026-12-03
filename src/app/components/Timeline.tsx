@@ -75,12 +75,12 @@ const Timeline = () => {
 
 
         { type: 'Education', title: 'Calumet High School', date: 'Sep 2015 - June 2018' },
-        { type: 'Education', title: 'Westwood High School ~ Diploma', date: 'Sep 2018 - May 2019' },
+        { type: 'Education', title: 'Westwood High School, Diploma', date: 'Graduated: May 2019' },
         { type: 'Education', title: 'A.S, General Education', date: 'Northern Michigan University | Graduated: Dec 2023' },
         { type: 'Education', title: 'B.S, Computer Science minor in Mathematics', date: 'Northern Michigan University | Graduated: May 2025' },
 
 
-        { type: 'Work', title: 'Isle Royale Ferry Line', role: 'Deckhand', date: 'Summers 2022-2025'},
+        { type: 'Work', title: 'Isle Royale Line Inc.', role: 'Deckhand', date: 'Summers 2022-2025'},
         { type: 'Work', title: 'iBeta Quality Assurance', role: 'Biometrics QA Tester', date: 'March 2026 - October 2026'},
 
         { type: 'Awards', title: 'Michigan Governor\'s High School Cyber Challenge', date: '2018' },

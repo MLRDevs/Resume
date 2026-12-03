@@ -38,7 +38,7 @@ export default function SkillsPage() {
                             them. This in turn not only proves I have these skills, but is also just a fun thing to showcase.
                         </div>
                         <div className="text-lg text-ice-white p-1">
-                            In the <span className="text-neon-green font-bold">Skills & History</span> section, you'll see a list of a variety of skills as well
+                            In the <span className="text-neon-green font-bold">Skills & Experience</span> section, you'll see a list of a variety of skills as well
                             as my work and education history. These skills are color coded based on how profecient I am with 
                             those skills, from ones I have used extensively to ones I've only used a handful of times. There is 
                             also a dropdown box so you can filter based on a variety of different types.
@@ -50,7 +50,7 @@ export default function SkillsPage() {
                     </IceCard>
 
                     {/* skills */}
-                    <IceCard className="w-full xl:w-1/2 items-center justify-center" title="Skills & History">
+                    <IceCard className="w-full xl:w-1/2 items-center justify-center" title="Skills & Experience">
                         <Timeline />
                     </IceCard>
 
